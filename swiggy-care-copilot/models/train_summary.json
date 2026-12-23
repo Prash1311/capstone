@@ -1,0 +1,25 @@
+{
+  "v1": {
+    "name": "Logistic regression",
+    "params": "defaults (see train.py)",
+    "precision": 0.9,
+    "recall": 0.21176470588235294,
+    "f1": 0.34285714285714286,
+    "roc_auc": 0.7922007404360346
+  },
+  "v2": {
+    "name": "Tuned random forest (GridSearchCV)",
+    "params": {
+      "max_depth": 4,
+      "max_features": 0.5,
+      "min_samples_leaf": 20
+    },
+    "precision": 1.0,
+    "recall": 0.18823529411764706,
+    "f1": 0.31683168316831684,
+    "roc_auc": 0.789255450431921,
+    "f1_at_threshold": 0.4175824175824176,
+    "threshold": 0.2
+  },
+  "date": "2026-12-15"
+}
