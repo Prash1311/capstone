@@ -4,3 +4,4 @@
 - 23 Dec, Part E: reran agent_eval; 8/8 scenarios match expected results.
 - 23 Dec, Part F: reran batch prediction; 4000 scores match committed file (max difference 2.2e-16).
 - 23 Dec, Part F: ran api_log against the local server; batch run flagged 482 of 4000, same as batch prediction. Response times in api_log.md are from the earlier run.
+- 23 Dec, Part D: reran llm and rag_eval; hit@1, hit@3 and hallucination check match the report.
