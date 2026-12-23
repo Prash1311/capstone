@@ -3,3 +3,4 @@
 - 23 Dec, Part C: reran text_train; macro-F1 0.9554 (TF-IDF) and 0.9778 (MiniLM + MLP) match the report.
 - 23 Dec, Part E: reran agent_eval; 8/8 scenarios match expected results.
 - 23 Dec, Part F: reran batch prediction; 4000 scores match committed file (max difference 2.2e-16).
+- 23 Dec, Part F: ran api_log against the local server; batch run flagged 482 of 4000, same as batch prediction. Response times in api_log.md are from the earlier run.
