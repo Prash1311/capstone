@@ -2,3 +2,4 @@
 - 23 Dec, Part B: reran segments and train; metrics in train_summary.json unchanged apart from run date; model_v1 and model_v2 files unchanged.
 - 23 Dec, Part C: reran text_train; macro-F1 0.9554 (TF-IDF) and 0.9778 (MiniLM + MLP) match the report.
 - 23 Dec, Part E: reran agent_eval; 8/8 scenarios match expected results.
+- 23 Dec, Part F: reran batch prediction; 4000 scores match committed file (max difference 2.2e-16).
